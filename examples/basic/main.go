@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/autobrr/go-crabbit"
+	"github.com/tetrahydroc/go-crabbit"
 )
 
 func main() {
